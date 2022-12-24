@@ -7,9 +7,9 @@ Cards and Card content styles
 // Feature Card
 .feature-card {
     width: 300px;
-    height: 320px;
+    height: 330px;
     background-color: #fff;
-    border-radius: 3px;
+    border-radius: 2px;
     margin: 0 auto;
     .card-title h4 {
         font-family: 'Open Sans', sans-serif;
@@ -18,14 +18,23 @@ Cards and Card content styles
         font-weight: 600;
         color: $blue-grey;
     }
+    .card-title h5 {
+        font-family: 'Open Sans', sans-serif;
+        padding-top: 5px;
+        font-size: 1.1rem;
+        font-weight: 500;
+        color: $blue-grey;
+    }
     .card-icon img {
         height: 120px;
-        margin-top: 20px;
+        margin-top: 10px;
     }
     .card-text {
-        padding: 0 40px;
+        padding: 0 30px;
         p {
-            color: $muted-grey;
+            font-size: 1.0rem;
+            font-weight: 500;
+            color: $grey;
         }
     }
     .card-action {
@@ -34,6 +43,11 @@ Cards and Card content styles
     &.is-bordered {
         border: 1px solid $fade-grey;
     }
+}
+
+.feature-card:active {
+    background-color: $grey-white;
+    opacity: 0.75;
 }
 
 // Flex Card
@@ -72,7 +86,7 @@ Cards and Card content styles
             }
             ul li a {
                 color: $grey-white;
-            }  
+            }
             ul li.is-active a {
                 color: $white;
                 border: 1px solid $white;
